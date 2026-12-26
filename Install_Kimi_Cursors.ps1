@@ -15,7 +15,7 @@ $ErrorActionPreference = "Stop"
 
 if (-not $Theme -and -not $Size -and -not $NoPrompt) {
     Write-Host ""
-    Write-Host "=== Kimi Moonshot Cursors v1.0.0 安装向导 ===" -ForegroundColor Cyan
+    Write-Host "=== Kimi Moonshot Cursors v1.2.1 安装向导 ===" -ForegroundColor Cyan
 
     Write-Host "第一步：请选择配色主题：" -ForegroundColor Yellow
     Write-Host "  [1] 暗夜月棱 Midnight（星空暗夜蓝 + 铂银描边 + 新月三棱镜彩虹光，推荐）"
